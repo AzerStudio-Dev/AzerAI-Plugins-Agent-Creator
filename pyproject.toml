@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "azerai-plugins-agent-creator"
-version = "5.0.0"
+version = "5.0.1"
 description = "**AzerAI Agent Creator Plugin** - Yeni AI Agentləri Yarat Plugin"
 readme = "README.md"
 license = {text = "MIT"}

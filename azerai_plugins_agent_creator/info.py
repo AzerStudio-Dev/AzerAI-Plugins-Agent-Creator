@@ -3,7 +3,7 @@ AzerAI Agent Creator Plugin - Plugin Haqqında Məlumatlar Və Metadata
 """
 PLUGIN_INFO = {
     "name": "azerai-plugins-agent-creator",
-    "version": "5.0.0",
+    "version": "5.0.1",
     "author": "AzerStudio Dev",
     "description": "**AzerAI Agent Creator Plugin** - Yeni AI Agentləri Yarat Plugin",
     "license": "MIT",
